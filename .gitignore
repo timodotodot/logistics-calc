@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+
+# EDT workspace
+.metadata/
+
+# 1C database and backups
+*.1CD
+*.dt
+*.cfl
+*.1cl
+
+# Temporary files
+*.tmp
+*.log
+*.bak
